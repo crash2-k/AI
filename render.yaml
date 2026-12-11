@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: marketpulse-api
+    runtime: node
+    rootDir: backend
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: AUTH_TRANSPORT
+        value: bearer
+      - key: JWT_EXPIRES_IN
+        value: 2h
+      - key: JWT_SECRET
+        generateValue: true
+      - key: DEMO_EVENT_KEY
+        generateValue: true
+      - key: MONGODB_URI
+        sync: false
+      - key: CLIENT_ORIGIN
+        sync: false
+
