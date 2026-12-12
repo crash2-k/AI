@@ -1,0 +1,30 @@
+.notification-row { width: 100%; border: 0; background: #fff; text-align: left; cursor: pointer; }
+.notification-row:hover { background: #f7f6ff; }
+.popover-title .text-button { border: 0; background: transparent; color: #625bd3; font-size: 10px; }
+.popover-title .text-button:disabled { color: #a0a2ad; }
+.record-modal { max-height: min(88vh, 820px); overflow-y: auto; }
+.record-detail-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px; padding: 4px 0 16px; }
+.record-detail-grid > div { min-width: 0; display: grid; gap: 5px; border: 1px solid #eff0f4; border-radius: 7px; padding: 10px; }
+.record-detail-grid small { color: #9294a2; font-size: 9px; text-transform: capitalize; }
+.record-detail-grid b { overflow-wrap: anywhere; font-size: 11px; font-weight: 600; }
+.campaign-performance { border-top: 1px solid #eff0f4; padding-top: 15px; }
+.campaign-performance h3 { margin: 0 0 11px; font: 700 14px Manrope, sans-serif; }
+.campaign-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.campaign-kpis span { border-radius: 7px; background: #f7f6ff; padding: 10px; color: #777988; font-size: 9px; }
+.campaign-kpis b { display: block; margin-bottom: 4px; color: #343444; font-size: 15px; }
+.campaign-performance > p { color: #9294a2; font-size: 9px; line-height: 1.5; }
+.campaign-account-list { display: grid; gap: 7px; max-height: 220px; overflow: auto; }
+.campaign-account-list > div { display: grid; grid-template-columns: minmax(100px, 1fr) 130px 130px; gap: 9px; align-items: center; padding: 8px; border: 1px solid #eff0f4; border-radius: 7px; }
+.campaign-account-list b { font-size: 10px; }
+.campaign-account-list label, .task-filter-row label { display: grid; gap: 4px; color: #9294a2; font-size: 9px; }
+.campaign-account-list input { min-width: 0; width: 100%; height: 29px; border: 1px solid #e9eaf0; border-radius: 5px; padding: 0 7px; font-size: 10px; }
+.task-filter-row { display: flex; gap: 10px; padding: 0 0 13px; }
+.task-filter-row select { height: 32px; min-width: 140px; border: 1px solid #e9eaf0; border-radius: 6px; background: white; padding: 0 9px; color: #656777; font-size: 10px; }
+@media (max-width: 650px) {
+  .campaign-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .campaign-account-list > div { grid-template-columns: 1fr 1fr; }
+  .campaign-account-list > div > b { grid-column: 1 / -1; }
+  .record-detail-grid { grid-template-columns: 1fr; }
+  .task-filter-row { flex-wrap: wrap; }
+}
+
